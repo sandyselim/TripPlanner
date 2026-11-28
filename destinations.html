@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Explore beautiful destinations in Egypt and around the world with TripPlanner.">
+
+    <title>Destinations | TripPlanner</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/destinations.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                Trip<span>Planner.</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html" class="active">Destinations</a></li>
+                <li><a href="plan-trip.html">Plan Your Trip</a></li>
+                <li><a href="budget.html">Budget</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <a href="plan-trip.html" class="nav-button">
+                Start Planning
+            </a>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Page Hero -->
+        <section class="destinations-hero">
+
+            <div class="container">
+
+                <p class="eyebrow">EXPLORE THE WORLD</p>
+
+                <h1>Find Your Next Destination</h1>
+
+                <p>
+                    From the ancient wonders of Egypt to the beautiful
+                    cities around the world, your next adventure awaits.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Search and Filters -->
+        <section class="destination-explorer container">
+
+            <div class="search-box">
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search by city or country..."
+                    aria-label="Search destinations"
+                >
+
+                <button id="searchButton" type="button">
+                    Search
+                </button>
+
+            </div>
+
+
+            <div class="filters">
+
+                <div class="filter-group">
+
+                    <label for="regionFilter">Region</label>
+
+                    <select id="regionFilter">
+
+                        <option value="all">All Regions</option>
+                        <option value="africa">Africa</option>
+                        <option value="europe">Europe</option>
+                        <option value="asia">Asia</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="filter-group">
+
+                    <label for="typeFilter">Travel Type</label>
+
+                    <select id="typeFilter">
+
+                        <option value="all">All Types</option>
+                        <option value="historical">Historical</option>
+                        <option value="cultural">Cultural</option>
+                        <option value="adventure">Adventure</option>
+                        <option value="relaxation">Relaxation</option>
+
+                    </select>
+
+                </div>
+
+
+                <button id="resetButton" class="reset-button" type="button">
+                    Reset Filters
+                </button>
+
+            </div>
+
+
+            <!-- Results Information -->
+            <div class="results-header">
+
+                <h2>Explore Destinations</h2>
+
+                <p id="resultsCount" aria-live="polite">
+                    Showing destinations...
+                </p>
+
+            </div>
+
+
+            <!-- Destination Cards -->
+            <div id="destinationGrid" class="destination-grid">
+
+                <!-- JavaScript will generate the cards here -->
+
+            </div>
+
+
+            <!-- No Results Message -->
+            <div id="noResults" class="no-results" hidden>
+
+                <h3>No destinations found</h3>
+
+                <p>
+                    Try another search or change your filters.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo footer-logo">
+                Trip<span>Planner.</span>
+            </a>
+
+            <p>Plan Less. Explore More.</p>
+
+            <p class="copyright">
+                &copy; 2026 TripPlanner. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    
+    <script src="js/main.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/destinations.js"></script>
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Destination Details | TripPlanner</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/destinations.css">
+    <link rel="stylesheet" href="css/destination-details.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">TripPlanner</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="plan-trip.html">Plan a Trip</a></li>
+                <li><a href="budget.html">Budget</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Destination Hero -->
+    <section class="details-hero" id="detailsHero">
+        <div class="hero-overlay">
+            <div class="container">
+                <p class="hero-label">EXPLORE THE WORLD</p>
+                <h1 id="destinationName">Destination Name</h1>
+                <p id="destinationLocation">Country</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destination Information -->
+    <main class="container details-container">
+
+        <section class="about-destination">
+            <h2>About This Destination</h2>
+            <p id="destinationDescription"></p>
+        </section>
+
+        <!-- Attractions -->
+        <section class="details-section">
+            <h2>Top Attractions</h2>
+            <div class="details-grid" id="attractionsList"></div>
+        </section>
+
+        <!-- Activities -->
+        <section class="details-section">
+            <h2>Things to Do</h2>
+            <div class="details-grid" id="activitiesList"></div>
+        </section>
+
+        <!-- Plan Trip -->
+        <section class="plan-cta">
+            <h2>Ready to Explore?</h2>
+            <p>Start planning your journey and create an unforgettable experience.</p>
+            <a href="#" id="planTripButton" class="btn">Plan a Trip</a>
+        </section>
+
+        <div class="back-link">
+            <a href="destinations.html">← Back to Destinations</a>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 TripPlanner. Plan Less. Explore More.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/destination-details.js"></script>
+
+</body>
+</html>

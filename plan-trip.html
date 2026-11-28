@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Plan Your Trip | TripPlanner</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/planner.css">
+</head>
+
+<body>
+
+   <!-- Navigation Bar -->
+<header class="header">
+    <nav class="navbar container">
+        <a href="index.html" class="logo">
+            Trip<span>Planner.</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="plan-trip.html" class="active">Plan Your Trip</a></li>
+            <li><a href="itinerary.html">My Itinerary</a></li>
+            <li><a href="budget.html">Budget</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <a href="plan-trip.html" class="nav-button">
+            Start Planning
+        </a>
+    </nav>
+</header>
+
+    <!-- Planner Hero -->
+    <section class="planner-hero">
+        <div class="container">
+            <p class="planner-label">YOUR NEXT ADVENTURE STARTS HERE</p>
+            <h1>Plan Your Perfect Trip</h1>
+            <p>Tell us what you love, and let us create a travel plan for you.</p>
+        </div>
+    </section>
+
+    <!-- Planner Form -->
+    <main class="container planner-container">
+
+        <section class="planner-form-section">
+
+            <h2>Customize Your Journey</h2>
+            <p class="form-intro">
+                Choose your preferences to create your personalized itinerary.
+            </p>
+
+            <form id="tripPlannerForm">
+
+                <!-- Destination -->
+                <div class="form-group">
+                    <label for="destinationSelect">Destination</label>
+
+                    <select id="destinationSelect" required>
+                        <option value="">Select a destination</option>
+                    </select>
+                </div>
+
+                <!-- Duration -->
+                <div class="form-group">
+                    <label for="durationInput">Trip Duration (Days)</label>
+
+                    <input
+                        type="number"
+                        id="durationInput"
+                        min="1"
+                        max="14"
+                        value="3"
+                        required
+                    >
+                    <small>Choose between 1 and 14 days.</small>
+                </div>
+
+                <!-- Travel Style -->
+                <div class="form-group">
+                    <label for="travelStyle">Travel Style</label>
+
+                    <select id="travelStyle" required>
+                        <option value="">Select travel style</option>
+                        <option value="historical">Historical</option>
+                        <option value="cultural">Cultural</option>
+                        <option value="adventure">Adventure</option>
+                        <option value="relaxation">Relaxation</option>
+                    </select>
+                </div>
+
+                <!-- Budget -->
+                <div class="form-group">
+                    <label for="budgetLevel">Budget Level</label>
+
+                    <select id="budgetLevel" required>
+                        <option value="">Select budget level</option>
+                        <option value="budget">Budget</option>
+                        <option value="moderate">Moderate</option>
+                        <option value="luxury">Luxury</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="generate-btn">
+                    Generate My Trip
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Generated Trip -->
+        <section id="tripResult" class="trip-result hidden">
+
+            <div class="result-header">
+                <p class="result-label">YOUR PERSONALIZED ITINERARY</p>
+                <h2 id="resultTitle"></h2>
+                <p id="resultSummary"></p>
+            </div>
+
+            <div id="itineraryDays" class="itinerary-days"></div>
+
+           
+           <div class="result-actions">
+
+             <a href="itinerary.html" id="editItineraryButton" class="edit-trip-btn">
+                 Customize My Itinerary
+            </a>
+
+            <button id="editTripButton" class="edit-trip-btn secondary-btn">
+                 Edit My Preferences
+            </button>
+
+           </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 TripPlanner. Plan Less. Explore More.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/planner.js"></script>
+
+</body>
+</html>

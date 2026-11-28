@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TripPlanner | Contact Us</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+<header class="header">
+    <nav class="navbar container">
+        <a href="index.html" class="logo">
+            Trip<span>Planner.</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="plan-trip.html">Plan Your Trip</a></li>
+            <li><a href="itinerary.html">My Itinerary</a></li>
+            <li><a href="budget.html">Budget</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+
+        <a href="plan-trip.html" class="nav-button">
+            Start Planning
+        </a>
+    </nav>
+</header>
+
+    <!-- Hero Section -->
+    <section class="contact-hero">
+        <div class="contact-hero-content">
+            <span class="contact-eyebrow">WE'D LOVE TO HEAR FROM YOU</span>
+            <h1>Get in Touch</h1>
+            <p>
+                Have a question, suggestion or feedback?
+                Send us a message and let us know.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <main class="contact-container">
+
+        <section class="contact-info">
+
+            <span class="section-label">CONTACT</span>
+            <h2>Let's make your next journey better.</h2>
+
+            <p class="contact-description">
+                Whether you have a question about planning your trip,
+                a suggestion for a destination, or feedback about
+                TripPlanner, we are always happy to hear from you.
+            </p>
+
+            <div class="contact-info-card">
+                <div class="contact-icon">✉</div>
+                <div>
+                    <h3>Send us a message</h3>
+                    <p>Fill out the form and share your thoughts.</p>
+                </div>
+            </div>
+
+            <div class="contact-info-card">
+                <div class="contact-icon">✦</div>
+                <div>
+                    <h3>Travel with confidence</h3>
+                    <p>
+                        We aim to make travel planning
+                        simple and enjoyable.
+                    </p>
+                </div>
+            </div>
+
+            <div class="contact-info-card">
+                <div class="contact-icon">⌖</div>
+                <div>
+                    <h3>Explore more</h3>
+                    <p>
+                        Discover destinations and build
+                        your next travel itinerary.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- Contact Form -->
+        <section class="contact-form-card">
+
+            <h2>Send a Message</h2>
+            <p class="contact-form-subtitle">
+                All fields are required.
+            </p>
+
+            <form id="contactForm" novalidate>
+
+                <!-- Name -->
+                <div class="contact-input-group">
+                    <label for="contactName">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="contactName"
+                        name="name"
+                        placeholder="Enter your name"
+                        maxlength="100"
+                        required
+                    >
+
+                    <small class="error-message" id="nameError"></small>
+                </div>
+
+                <!-- Email -->
+                <div class="contact-input-group">
+                    <label for="contactEmail">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="contactEmail"
+                        name="email"
+                        placeholder="example@email.com"
+                        maxlength="150"
+                        required
+                    >
+
+                    <small class="error-message" id="emailError"></small>
+                </div>
+
+                <!-- Subject -->
+                <div class="contact-input-group">
+                    <label for="contactSubject">Subject</label>
+
+                    <input
+                        type="text"
+                        id="contactSubject"
+                        name="subject"
+                        placeholder="What is your message about?"
+                        maxlength="150"
+                        required
+                    >
+
+                    <small class="error-message" id="subjectError"></small>
+                </div>
+
+                <!-- Message -->
+                <div class="contact-input-group">
+                    <label for="contactMessage">Message</label>
+
+                    <textarea
+                        id="contactMessage"
+                        name="message"
+                        rows="6"
+                        maxlength="2000"
+                        placeholder="Write your message here..."
+                        required
+                    ></textarea>
+
+                    <small class="error-message" id="messageError"></small>
+                </div>
+
+                <!-- Submit -->
+                <button type="submit" class="contact-submit-btn">
+                    Send Message
+                </button>
+
+                <!-- Success Message -->
+                <div
+                    id="contactSuccess"
+                    class="contact-success"
+                    role="status"
+                    aria-live="polite"
+                    hidden
+                >
+                    <h3>Message submitted successfully!</h3>
+                    <p>
+                        Thank you for contacting TripPlanner.
+                        Your message has been saved on this browser.
+                    </p>
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h2>TripPlanner.</h2>
+            <p>Plan Less. Explore More.</p>
+        </div>
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+
+</body>
+</html>

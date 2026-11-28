@@ -1,0 +1,350 @@
+
+/* ===== General Settings ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --navy: #263746;
+    --sage: #8DA99A;
+    --off-white: #F7F7F2;
+    --sand: #E8DCC8;
+    --charcoal: #30343B;
+    --white: #FFFFFF;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--off-white);
+    color: var(--charcoal);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    width: 88%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-padding {
+    padding: 80px 0;
+}
+
+
+/* ===== Navigation ===== */
+
+.header {
+    background-color: var(--white);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+
+.navbar {
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: var(--navy);
+}
+
+.logo span {
+    color: var(--sage);
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--sage);
+}
+
+.nav-button {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 11px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.nav-button:hover {
+    background-color: var(--sage);
+}
+
+
+/* ===== Hero Section ===== */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    color: var(--white);
+    background:
+        linear-gradient(rgba(25, 39, 50, 0.72),
+        rgba(25, 39, 50, 0.72)),
+        url("../Media/hero.jpg") center/cover no-repeat;
+}
+
+.hero-content {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.eyebrow {
+    color: var(--sage);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: var(--sage);
+}
+
+.hero-description {
+    max-width: 550px;
+    color: #E5E8E8;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--sage);
+    color: var(--navy);
+}
+
+.btn-primary:hover {
+    background-color: var(--sand);
+}
+
+.btn-outline {
+    border: 1px solid var(--white);
+    color: var(--white);
+}
+
+.btn-outline:hover {
+    background-color: var(--white);
+    color: var(--navy);
+}
+
+
+/* ===== Introduction ===== */
+
+.intro {
+    text-align: center;
+    max-width: 850px;
+}
+
+.intro h2,
+.section-heading h2 {
+    color: var(--navy);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.intro > p:last-child {
+    color: #69747C;
+}
+
+
+/* ===== Featured Destinations ===== */
+
+.featured {
+    background-color: #F0F1EB;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+    gap: 20px;
+}
+
+.text-link {
+    color: var(--navy);
+    font-weight: bold;
+}
+
+.text-link:hover {
+    color: var(--sage);
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.destination-card {
+    background-color: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+
+.destination-card:hover {
+    transform: translateY(-6px);
+}
+
+.destination-image {
+    height: 220px;
+    background-size: cover;
+    background-position: center;
+}
+
+.egypt-image {
+    background-image: url("../Media/Egypt/Luxor.jpg");
+}
+
+.italy-image {
+    background-image: url("../Media/International/Rome.jpg");
+}
+
+.japan-image {
+    background-image: url("../Media/International/Kyoto.jpg");
+}
+
+.destination-info {
+    padding: 22px;
+}
+
+.destination-info span {
+    color: var(--sage);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.destination-info h3 {
+    color: var(--navy);
+    font-size: 23px;
+    margin: 5px 0;
+}
+
+.destination-info p {
+    color: #69747C;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.destination-info a {
+    color: var(--navy);
+    font-weight: bold;
+}
+
+.destination-info a:hover {
+    color: var(--sage);
+}
+
+
+/* ===== How It Works ===== */
+
+.centered {
+    justify-content: center;
+    text-align: center;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.step {
+    padding: 25px;
+    border: 1px solid #E2E5E1;
+    border-radius: 10px;
+    background-color: var(--white);
+}
+
+.step-number {
+    color: var(--sage);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.step h3 {
+    color: var(--navy);
+    margin: 12px 0 8px;
+}
+
+.step p {
+    color: #69747C;
+    font-size: 14px;
+}
+
+
+/* ===== Footer ===== */
+
+.footer {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 35px 0;
+}
+
+.footer-content {
+    text-align: center;
+}
+
+.footer-logo {
+    color: var(--white);
+}
+
+.footer-content > p {
+    margin-top: 8px;
+    color: #D3DAD8;
+}
+
+.copyright {
+    font-size: 12px;
+    margin-top: 20px !important;
+}
+
+

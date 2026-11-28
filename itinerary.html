@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Itinerary | TripPlanner</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/itinerary.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+<header class="header">
+    <nav class="navbar container">
+        <a href="index.html" class="logo">
+            Trip<span>Planner.</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="plan-trip.html">Plan Your Trip</a></li>
+            <li><a href="itinerary.html" class="active">My Itinerary</a></li>
+            <li><a href="budget.html">Budget</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <a href="plan-trip.html" class="nav-button">
+            Start Planning
+        </a>
+    </nav>
+</header>
+
+    <!-- Editor Hero -->
+    <section class="editor-hero">
+        <div class="container">
+            <p class="editor-label">YOUR JOURNEY · YOUR CHOICES</p>
+            <h1>My Itinerary</h1>
+            <p>Customize your trip and make it your own.</p>
+        </div>
+    </section>
+
+    <!-- Editor -->
+    <main class="container editor-container">
+
+        <div id="emptyState" class="empty-state hidden">
+            <h2>No Trip Found</h2>
+
+            <p>
+                You haven't generated a trip yet.
+                Start planning your journey to see your itinerary here.
+            </p>
+
+            <a href="plan-trip.html" class="editor-btn">
+                Start Planning
+            </a>
+        </div>
+
+        <section id="editorSection" class="hidden">
+
+            <!-- Trip Summary -->
+            <div class="trip-summary-card">
+
+                <div>
+                    <p class="summary-label">DESTINATION</p>
+                    <h2 id="tripDestination"></h2>
+                    <p id="tripMeta"></p>
+                </div>
+
+                <a href="plan-trip.html" class="change-trip-link">
+                    Change Trip
+                </a>
+
+            </div>
+
+            <!-- Editor Instructions -->
+            <div class="editor-intro">
+                <h2>Your Daily Plans</h2>
+
+                <p>
+                    Edit, remove or add activities to customize
+                    every day of your journey.
+                </p>
+            </div>
+
+            <!-- Days -->
+            <div id="editorDays"></div>
+
+            <!-- Actions -->
+            <div class="editor-actions">
+
+                <button id="saveTripButton" class="editor-btn">
+                    Save My Itinerary
+                </button>
+
+                <a href="budget.html" class="editor-btn secondary-editor-btn">
+                    Calculate My Budget
+                </a>
+
+            </div>
+
+            <p id="saveMessage" class="save-message hidden">
+                Your itinerary has been saved!
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 TripPlanner. Plan Less. Explore More.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/itinerary.js"></script>
+
+</body>
+</html>

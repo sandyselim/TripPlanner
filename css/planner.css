@@ -1,0 +1,314 @@
+
+/* =========================
+   Planner Hero
+========================= */
+
+.planner-hero {
+    background: #263746;
+    color: #F7F7F2;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.planner-hero .container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.planner-label {
+    color: #8DA99A;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.planner-hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.planner-hero p:last-child {
+    color: #E8DCC8;
+    line-height: 1.7;
+}
+
+/* =========================
+   Planner Container
+========================= */
+
+.planner-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 60px auto;
+}
+
+.planner-form-section {
+    background: #F7F7F2;
+    padding: 40px;
+    border-radius: 12px;
+}
+
+.planner-form-section h2 {
+    color: #263746;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.form-intro {
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+/* =========================
+   Form
+========================= */
+
+#tripPlannerForm {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #263746;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #D5D8D5;
+    border-radius: 7px;
+    background: white;
+    color: #30343B;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #8DA99A;
+}
+
+.form-group small {
+    color: #777;
+    font-size: 13px;
+}
+
+.generate-btn {
+    background: #263746;
+    color: #F7F7F2;
+    border: none;
+    padding: 16px;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.generate-btn:hover {
+    background: #8DA99A;
+    color: #263746;
+}
+
+/* =========================
+   Trip Results
+========================= */
+
+.trip-result {
+    margin-top: 60px;
+    scroll-margin-top: 30px;
+}
+
+.hidden {
+    display: none;
+}
+
+.result-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.result-label {
+    color: #8DA99A;
+    letter-spacing: 2px;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.result-header h2 {
+    color: #263746;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.result-header p:last-child {
+    color: #666;
+    line-height: 1.7;
+}
+
+/* =========================
+   Itinerary Days
+========================= */
+
+.itinerary-days {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.day-card {
+    background: white;
+    border: 1px solid #E4E6E2;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(38, 55, 70, 0.05);
+}
+
+.day-header {
+    background: #263746;
+    color: white;
+    padding: 20px 25px;
+}
+
+.day-header h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.day-header p {
+    color: #E8DCC8;
+    font-size: 14px;
+}
+
+.day-content {
+    padding: 25px;
+}
+
+.activity-item {
+    padding: 18px 0;
+    border-bottom: 1px solid #E8E8E4;
+}
+
+.activity-item:last-child {
+    border-bottom: none;
+}
+
+.activity-item h4 {
+    color: #263746;
+    margin-bottom: 8px;
+    font-size: 17px;
+}
+
+.activity-item p {
+    color: #666;
+    line-height: 1.7;
+}
+
+/* =========================
+   Edit Button
+========================= */
+
+.edit-trip-btn {
+    display: block;
+    margin: 35px auto;
+    padding: 14px 28px;
+    background: #8DA99A;
+    color: #263746;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.edit-trip-btn:hover {
+    background: #E8DCC8;
+}
+
+/* =========================
+   Responsive Design
+========================= */
+
+@media (max-width: 768px) {
+
+    .planner-hero {
+        padding: 55px 0;
+    }
+
+    .planner-hero h1 {
+        font-size: 32px;
+    }
+
+    .planner-container {
+        margin: 35px auto;
+    }
+
+    .planner-form-section {
+        padding: 25px;
+    }
+
+    .planner-form-section h2 {
+        font-size: 24px;
+    }
+
+    .result-header h2 {
+        font-size: 28px;
+    }
+
+    .day-content {
+        padding: 18px;
+    }
+
+}
+
+
+/* Planner Result Actions */
+
+.result-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.result-actions .edit-trip-btn {
+    margin: 0;
+    text-align: center;
+    text-decoration: none;
+}
+
+.secondary-btn {
+    background: #E8DCC8;
+    color: #263746;
+}
+
+.secondary-btn:hover {
+    background: #8DA99A;
+}
+
+@media (max-width: 768px) {
+
+    .result-actions {
+        flex-direction: column;
+    }
+
+    .result-actions .edit-trip-btn {
+        width: 100%;
+    }
+
+}

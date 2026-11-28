@@ -1,0 +1,162 @@
+
+/* Destination Details Page */
+
+.details-hero {
+    min-height: 420px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    color: white;
+}
+
+.hero-overlay {
+    min-height: 420px;
+    background: linear-gradient(
+        rgba(38, 55, 70, 0.35),
+        rgba(38, 55, 70, 0.75)
+    );
+    display: flex;
+    align-items: center;
+}
+
+.hero-overlay .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.hero-label {
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.details-hero h1 {
+    font-size: 52px;
+    margin-bottom: 10px;
+}
+
+.details-hero p {
+    font-size: 18px;
+}
+
+.details-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 60px auto;
+}
+
+.about-destination {
+    margin-bottom: 55px;
+}
+
+.about-destination h2,
+.details-section h2 {
+    color: #263746;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.about-destination p {
+    color: #555;
+    line-height: 1.8;
+    font-size: 17px;
+    max-width: 850px;
+}
+
+.details-section {
+    margin-bottom: 55px;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.detail-item {
+    background: #F7F7F2;
+    border-left: 4px solid #8DA99A;
+    padding: 20px;
+    border-radius: 8px;
+    color: #30343B;
+    font-size: 16px;
+    transition: transform 0.2s ease;
+}
+
+.detail-item:hover {
+    transform: translateY(-4px);
+}
+
+.plan-cta {
+    background: #263746;
+    color: white;
+    text-align: center;
+    padding: 55px 25px;
+    border-radius: 12px;
+    margin: 65px 0 35px;
+}
+
+.plan-cta h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.plan-cta p {
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    background: #8DA99A;
+    color: #263746;
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #E8DCC8;
+}
+
+.back-link {
+    margin: 30px 0;
+}
+
+.back-link a {
+    color: #263746;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-link a:hover {
+    color: #8DA99A;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+    .details-hero,
+    .hero-overlay {
+        min-height: 320px;
+    }
+
+    .details-hero h1 {
+        font-size: 36px;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .details-container {
+        margin: 35px auto;
+    }
+
+    .plan-cta h2 {
+        font-size: 24px;
+    }
+}

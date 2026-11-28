@@ -1,0 +1,347 @@
+
+/* =========================
+   Editor Hero
+========================= */
+
+.editor-hero {
+    background: #263746;
+    color: #F7F7F2;
+    text-align: center;
+    padding: 70px 0;
+}
+
+.editor-hero .container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.editor-label {
+    color: #8DA99A;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.editor-hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.editor-hero p:last-child {
+    color: #E8DCC8;
+}
+
+/* =========================
+   Editor Container
+========================= */
+
+.editor-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 55px auto;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* =========================
+   Trip Summary
+========================= */
+
+.trip-summary-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background: #F7F7F2;
+    padding: 30px;
+    border-radius: 12px;
+    border-left: 5px solid #8DA99A;
+}
+
+.summary-label {
+    color: #8DA99A;
+    letter-spacing: 2px;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.trip-summary-card h2 {
+    color: #263746;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+#tripMeta {
+    color: #666;
+    line-height: 1.7;
+}
+
+.change-trip-link {
+    color: #263746;
+    text-decoration: none;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.change-trip-link:hover {
+    color: #8DA99A;
+}
+
+/* =========================
+   Intro
+========================= */
+
+.editor-intro {
+    margin: 45px 0 25px;
+}
+
+.editor-intro h2 {
+    color: #263746;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.editor-intro p {
+    color: #666;
+    line-height: 1.7;
+}
+
+/* =========================
+   Day Cards
+========================= */
+
+.editor-day-card {
+    background: white;
+    border: 1px solid #E4E6E2;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(38, 55, 70, 0.05);
+}
+
+.editor-day-header {
+    background: #263746;
+    color: white;
+    padding: 20px 25px;
+}
+
+.editor-day-header h3 {
+    font-size: 21px;
+}
+
+.editor-day-body {
+    padding: 25px;
+}
+
+.editor-activity {
+    background: #F7F7F2;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+}
+
+.editor-activity:last-child {
+    margin-bottom: 0;
+}
+
+.activity-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+}
+
+.activity-time {
+    color: #263746;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.activity-name {
+    color: #30343B;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.activity-description {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   Activity Buttons
+========================= */
+
+.activity-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.small-btn {
+    padding: 9px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.edit-btn {
+    background: #8DA99A;
+    color: #263746;
+}
+
+.edit-btn:hover {
+    background: #D3DFD7;
+}
+
+.delete-btn {
+    background: #E8DCC8;
+    color: #30343B;
+}
+
+.delete-btn:hover {
+    background: #D8C7AD;
+}
+
+/* =========================
+   Add Activity
+========================= */
+
+.add-activity-btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    border: 2px dashed #8DA99A;
+    background: transparent;
+    color: #263746;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-activity-btn:hover {
+    background: #F7F7F2;
+}
+
+/* =========================
+   Editor Actions
+========================= */
+
+.editor-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 45px;
+}
+
+.editor-btn {
+    display: inline-block;
+    padding: 14px 25px;
+    background: #263746;
+    color: #F7F7F2;
+    border: none;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.editor-btn:hover {
+    background: #8DA99A;
+    color: #263746;
+}
+
+.secondary-editor-btn {
+    background: #E8DCC8;
+    color: #263746;
+}
+
+.secondary-editor-btn:hover {
+    background: #8DA99A;
+}
+
+.save-message {
+    text-align: center;
+    margin-top: 20px;
+    color: #263746;
+    font-weight: bold;
+}
+
+/* =========================
+   Empty State
+========================= */
+
+.empty-state {
+    text-align: center;
+    background: #F7F7F2;
+    padding: 50px 25px;
+    border-radius: 12px;
+}
+
+.empty-state h2 {
+    color: #263746;
+    margin-bottom: 15px;
+}
+
+.empty-state p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 768px) {
+
+    .editor-hero {
+        padding: 50px 0;
+    }
+
+    .editor-hero h1 {
+        font-size: 32px;
+    }
+
+    .trip-summary-card {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px;
+    }
+
+    .trip-summary-card h2 {
+        font-size: 25px;
+    }
+
+    .editor-day-body {
+        padding: 18px;
+    }
+
+    .editor-activity {
+        padding: 15px;
+    }
+
+    .editor-actions {
+        flex-direction: column;
+    }
+
+    .editor-btn {
+        width: 100%;
+    }
+
+}

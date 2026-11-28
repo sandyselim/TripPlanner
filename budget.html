@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripPlanner | Budget Calculator</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/budget.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+<header class="header">
+    <nav class="navbar container">
+        <a href="index.html" class="logo">
+            Trip<span>Planner.</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="plan-trip.html">Plan Your Trip</a></li>
+            <li><a href="itinerary.html">My Itinerary</a></li>
+            <li><a href="budget.html" class="active">Budget</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <a href="plan-trip.html" class="nav-button">
+            Start Planning
+        </a>
+    </nav>
+</header>
+
+    <!-- Page Hero -->
+    <section class="budget-hero">
+        <div class="budget-hero-content">
+            <p class="budget-eyebrow">SMART TRAVEL PLANNING</p>
+            <h1>Plan Your Budget</h1>
+            <p>
+                Estimate your travel expenses and make
+                the most out of your journey.
+            </p>
+        </div>
+    </section>
+
+    <main class="budget-container">
+
+        <!-- Empty State -->
+        <section id="emptyBudgetState" class="empty-budget" hidden>
+            <h2>No Trip Found</h2>
+            <p>
+                You need to create a trip before calculating
+                its budget.
+            </p>
+            <a href="plan-trip.html" class="budget-primary-btn">
+                Create My Trip
+            </a>
+        </section>
+
+        <!-- Budget Section -->
+        <section id="budgetSection" hidden>
+
+            <!-- Trip Information -->
+            <div class="budget-trip-info">
+                <div>
+                    <span class="section-label">YOUR TRIP</span>
+                    <h2 id="budgetDestination">Destination</h2>
+                    <p id="budgetTripDetails"></p>
+                </div>
+
+                <a href="itinerary.html" class="back-trip-btn">
+                    View Itinerary
+                </a>
+            </div>
+
+            <!-- Budget Form -->
+            <div class="budget-layout">
+
+                <div class="budget-form-card">
+                    <h2>Expense Breakdown</h2>
+                    <p class="budget-subtitle">
+                        Enter your estimated costs below.
+                    </p>
+
+                    <form id="budgetForm">
+
+                        <!-- Accommodation -->
+                        <div class="budget-input-group">
+                            <label for="accommodation">
+                                Accommodation
+                                <span id="nightLabel"></span>
+                            </label>
+
+                            <div class="input-with-unit">
+                                <input
+                                    type="number"
+                                    id="accommodation"
+                                    min="0"
+                                    step="0.01"
+                                    value="0"
+                                    required
+                                >
+                                <span>EGP / night</span>
+                            </div>
+
+                            <small>
+                                The cost of accommodation per night.
+                            </small>
+                        </div>
+
+                        <!-- Food -->
+                        <div class="budget-input-group">
+                            <label for="food">
+                                Food
+                            </label>
+
+                            <div class="input-with-unit">
+                                <input
+                                    type="number"
+                                    id="food"
+                                    min="0"
+                                    step="0.01"
+                                    value="0"
+                                    required
+                                >
+                                <span>EGP / day</span>
+                            </div>
+
+                            <small>
+                                Your estimated food expenses per day.
+                            </small>
+                        </div>
+
+                        <!-- Transportation -->
+                        <div class="budget-input-group">
+                            <label for="transportation">
+                                Transportation
+                            </label>
+
+                            <div class="input-with-unit">
+                                <input
+                                    type="number"
+                                    id="transportation"
+                                    min="0"
+                                    step="0.01"
+                                    value="0"
+                                    required
+                                >
+                                <span>EGP</span>
+                            </div>
+
+                            <small>
+                                Total transportation expenses for the trip.
+                            </small>
+                        </div>
+
+                        <!-- Activities -->
+                        <div class="budget-input-group">
+                            <label for="activities">
+                                Activities & Attractions
+                            </label>
+
+                            <div class="input-with-unit">
+                                <input
+                                    type="number"
+                                    id="activities"
+                                    min="0"
+                                    step="0.01"
+                                    value="0"
+                                    required
+                                >
+                                <span>EGP</span>
+                            </div>
+
+                            <small>
+                                Total tickets, tours and activities.
+                            </small>
+                        </div>
+
+                        <!-- Other Expenses -->
+                        <div class="budget-input-group">
+                            <label for="other">
+                                Other Expenses
+                            </label>
+
+                            <div class="input-with-unit">
+                                <input
+                                    type="number"
+                                    id="other"
+                                    min="0"
+                                    step="0.01"
+                                    value="0"
+                                    required
+                                >
+                                <span>EGP</span>
+                            </div>
+
+                            <small>
+                                Shopping, emergency expenses or anything else.
+                            </small>
+                        </div>
+
+                        <div class="budget-actions">
+                            <button
+                                type="submit"
+                                class="budget-primary-btn"
+                            >
+                                Save Budget
+                            </button>
+
+                            <button
+                                type="button"
+                                id="resetBudgetButton"
+                                class="budget-reset-btn"
+                            >
+                                Reset
+                            </button>
+                        </div>
+
+                        <p id="budgetMessage" class="budget-message"></p>
+
+                    </form>
+                </div>
+
+                <!-- Budget Summary -->
+                <div class="budget-summary-card">
+
+                    <div class="summary-header">
+                        <span class="section-label">YOUR ESTIMATE</span>
+                        <h2>Budget Summary</h2>
+                    </div>
+
+                    <div class="total-budget">
+                        <span>Total Estimated Budget</span>
+                        <h3 id="totalBudget">0 EGP</h3>
+                    </div>
+
+                    <div class="daily-budget">
+                        <span>Estimated Cost Per Day</span>
+                        <h3 id="dailyBudget">0 EGP</h3>
+                    </div>
+
+                    <div class="expense-breakdown">
+
+                        <div class="expense-row">
+                            <div class="expense-name">
+                                <span class="expense-dot dot-accommodation"></span>
+                                <span>Accommodation</span>
+                            </div>
+                            <span id="accommodationTotal">0 EGP</span>
+                        </div>
+
+                        <div class="expense-row">
+                            <div class="expense-name">
+                                <span class="expense-dot dot-food"></span>
+                                <span>Food</span>
+                            </div>
+                            <span id="foodTotal">0 EGP</span>
+                        </div>
+
+                        <div class="expense-row">
+                            <div class="expense-name">
+                                <span class="expense-dot dot-transport"></span>
+                                <span>Transportation</span>
+                            </div>
+                            <span id="transportationTotal">0 EGP</span>
+                        </div>
+
+                        <div class="expense-row">
+                            <div class="expense-name">
+                                <span class="expense-dot dot-activities"></span>
+                                <span>Activities</span>
+                            </div>
+                            <span id="activitiesTotal">0 EGP</span>
+                        </div>
+
+                        <div class="expense-row">
+                            <div class="expense-name">
+                                <span class="expense-dot dot-other"></span>
+                                <span>Other Expenses</span>
+                            </div>
+                            <span id="otherTotal">0 EGP</span>
+                        </div>
+
+                    </div>
+
+                    <!-- Breakdown Bars -->
+                    <div class="budget-bars">
+                        <h3>Expense Distribution</h3>
+
+                        <div class="bar-group">
+                            <label>Accommodation</label>
+                            <div class="bar-track">
+                                <div id="accommodationBar"
+                                     class="budget-bar bar-accommodation">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bar-group">
+                            <label>Food</label>
+                            <div class="bar-track">
+                                <div id="foodBar"
+                                     class="budget-bar bar-food">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bar-group">
+                            <label>Transportation</label>
+                            <div class="bar-track">
+                                <div id="transportationBar"
+                                     class="budget-bar bar-transport">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bar-group">
+                            <label>Activities</label>
+                            <div class="bar-track">
+                                <div id="activitiesBar"
+                                     class="budget-bar bar-activities">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bar-group">
+                            <label>Other Expenses</label>
+                            <div class="bar-track">
+                                <div id="otherBar"
+                                     class="budget-bar bar-other">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h2>TripPlanner.</h2>
+            <p>Plan Less. Explore More.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/budget.js"></script>
+
+</body>
+</html>
