@@ -60,6 +60,35 @@ The website allows users to discover destinations in Egypt and around the world,
 - Contact form with input validation.
 - Store submitted messages locally.
 
+## 📸 Project Screenshots
+
+### 🏠 Home Page
+<img src="screenshots/01-home.png.png" width="450">
+
+### 🌍 Destinations
+<img src="screenshots/02-destinations.png.png" width="450">
+
+### 🔎 Search & Filters
+<img src="screenshots/03-search-filter.png.png" width="450">
+
+### 📍 Destination Details
+<img src="screenshots/04-destination-details.png.png" width="450">
+
+### ✈️ Trip Planner
+<img src="screenshots/05-trip-planner.png.png" width="450">
+
+### 🗓️ Generated Trip
+<img src="screenshots/06-generated-trip.png.png" width="450">
+
+### 📝 Itinerary Management
+<img src="screenshots/07-itinerary.png.png" width="450">
+
+### 💰 Budget Calculator
+<img src="screenshots/09-budget.png.png" width="450">
+
+### 📩 Contact Page
+<img src="screenshots/10-contact.png.png" width="450">
+
 ## Technologies Used
 
 - HTML5 — Structure and content.
