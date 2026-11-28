@@ -71,6 +71,7 @@ The website allows users to discover destinations in Egypt and around the world,
 
 ```text
 TripPlanner/
+│
 ├── index.html
 ├── destinations.html
 ├── destination-details.html
@@ -99,10 +100,25 @@ TripPlanner/
 │   ├── budget.js
 │   └── contact.js
 │
-└── images/
-    ├── hero.jpg
-    ├── egypt/
-    └── international/
+├── images/
+│   ├── hero.jpg
+│   ├── egypt/
+│   └── international/
+│
+├── screenshots/
+│   ├── 01-home.png
+│   ├── 02-destinations.png
+│   ├── 03-search-filter.png
+│   ├── 04-destination-details.png
+│   ├── 05-trip-planner.png
+│   ├── 06-generated-trip.png
+│   ├── 07-itinerary.png
+│   ├── 08-itinerary-edit.png
+│   ├── 09-budget-calculation.png
+│   ├── 10-contact.png
+│   ├── 11-contact-validation.png
+│
+└── README.md
 ```
 
 ## How to Run the Project
